@@ -1,7 +1,11 @@
 # Two-Sentence AI Horror — Akun 3
 
+[![make.fun · u-jefflie-two-sentence-ai-horror-6a5a2df9](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9.svg)](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-two-sentence-ai-horror-6a5a2df9)
+[![rank](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9/fagamers1234-alt/two-sentence-ai-horror-akun3/rank.svg)](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-two-sentence-ai-horror-6a5a2df9)
+[![reward](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9/fagamers1234-alt/two-sentence-ai-horror-akun3/reward.svg)](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-two-sentence-ai-horror-6a5a2df9)
+
 Entry for the make.fun competition
-`u-jefflie-two-sentence-ai-horror-6a5a2df9`.
+[`u-jefflie-two-sentence-ai-horror-6a5a2df9`](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9).
 
 `main.ts` writes a two-sentence horror story about AI agents (280
 characters or fewer) to `/output/entry.txt` (or
